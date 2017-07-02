@@ -1,4 +1,4 @@
-# Feature to add new host in Nagios Core
+# Feature to add a new host in Nagios Core
 
 ***
 
