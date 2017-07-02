@@ -1,4 +1,4 @@
-![IIT-bombay-logo-image](https://upload.wikimedia.org/wikipedia/en/thumb/5/58/IIT_Bombay_Logo.svg/490px-IIT_Bombay_Logo.svg.png)
+![IIT-Bombay-logo-image](https://upload.wikimedia.org/wikipedia/en/thumb/5/58/IIT_Bombay_Logo.svg/300px-IIT_Bombay_Logo.svg.png)
 
 ***
 
