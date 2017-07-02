@@ -1,6 +1,3 @@
-# Feature to add a new host in Nagios Core
-
-***
 
 ## Motivation
 ***
