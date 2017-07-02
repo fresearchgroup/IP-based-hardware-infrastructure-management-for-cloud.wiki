@@ -5,7 +5,7 @@
 * How it works
 * Features implemented
   * Implement IPMI plugin
-  * Feature to add new host
+  * [Feature to add a new host](https://github.com/fresearchgroup/IP-based-hardware-infrastructure-management-for-cloud/wiki/Feature-to-add-a-new-host-in-Nagios-Core)
   * Feature to add new service to already existing host
   * Feature to remove a host
 * Future scope
