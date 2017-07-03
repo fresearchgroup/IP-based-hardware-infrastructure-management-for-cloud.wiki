@@ -32,6 +32,8 @@ Management information base (MIB):  SNMP protocol provide information about devi
 Structure of management information (SMI): SMI defines rule for naming objects, defining object types and showing how to encode objects and data.
 
 
+
+
 ## **SMTP**
  
 ### **What is SMTP?**
