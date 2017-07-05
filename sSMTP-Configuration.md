@@ -6,9 +6,11 @@
 2. Make changes in ssmtp.conf file:
 
 gksu gedit /etc/ssmtp/ssmtp.conf
-            root = Your Email Address
-            mailhub = smtp.cse.iitb.ac.in
-            rewriteDomain = cse.iitb.ac.in
+
+root = Your Email Address
+
+mailhub = smtp.cse.iitb.ac.in
+rewriteDomain = cse.iitb.ac.in
             AuthUser = Your Email Address
             AuthPass = Your Password
             fromLineOverride = YES
