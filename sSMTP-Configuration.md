@@ -1,6 +1,6 @@
 **sSMTP Configuration**
 
-1. Install ssmtp:
+1. Install ssmtp:<br>
     sudo apt-get install ssmtp
 
 2. Make changes in ssmtp.conf file:
