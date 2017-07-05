@@ -5,24 +5,24 @@
 
 2. Make changes in ssmtp.conf file:
 
-gksu gedit /etc/ssmtp/ssmtp.conf
+   gksu gedit /etc/ssmtp/ssmtp.conf
 
-root = Your Email Address
+   root = Your Email Address
 
-mailhub = smtp.cse.iitb.ac.in
+   mailhub = smtp.cse.iitb.ac.in
 
-rewriteDomain = cse.iitb.ac.in
+   rewriteDomain = cse.iitb.ac.in
     
-AuthUser = Your Email Address
+   AuthUser = Your Email Address
 
-AuthPass = Your Password
+   AuthPass = Your Password
 
-fromLineOverride = YES
+   fromLineOverride = YES
 
-UseTLS = YES
+   UseTLS = YES
 
-UseSTARTTLS = YES
+   UseSTARTTLS = YES
 
 3. Write into file /etc/ssmtp/revaliases
             
-root: Your Email:mail.cse.iitb.ac.in:25   
+   root: Your Email:mail.cse.iitb.ac.in:25   
