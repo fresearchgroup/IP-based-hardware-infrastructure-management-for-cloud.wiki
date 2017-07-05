@@ -26,3 +26,5 @@
 3. Write into file /etc/ssmtp/revaliases
             
    root: Your Email:mail.cse.iitb.ac.in:25   
+
+4. Give your email address in /usr/local/nagios/etc/objects/contacts.cfg
