@@ -4,7 +4,8 @@
     sudo apt-get install ssmtp
 
 2. Make changes in ssmtp.conf file:
-    gksu gedit /etc/ssmtp/ssmtp.conf
+
+gksu gedit /etc/ssmtp/ssmtp.conf
             root = Your Email Address
             mailhub = smtp.cse.iitb.ac.in
             rewriteDomain = cse.iitb.ac.in
